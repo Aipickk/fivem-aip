@@ -1,0 +1,7 @@
+================================================================
+======== Log Rotated - 12/19/2026, 12:00:00 AM                  
+================================================================
+[ citizen-server-impl] server thread hitch warning: timer interval of 769 milliseconds
+[ citizen-server-impl] server thread hitch warning: timer interval of 225 milliseconds
+[ citizen-server-impl] sync thread hitch warning: timer interval of 332 milliseconds
+[ citizen-server-impl] network thread hitch warning: timer interval of 334 milliseconds
