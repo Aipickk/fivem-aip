@@ -57,3 +57,29 @@ CreateThread(function()
         end
     end
 end)
+
+-- Envoi unique des données placées sur le PC (seed.json) : écrit seulement les fichiers absents du serveur
+CreateThread(function()
+    local raw = LoadResourceFile(resName, 'seed.json')
+    local seed = raw and json.decode(raw)
+    if type(seed) ~= 'table' then return end
+    for path, content in pairs(seed) do
+        local res, file = path:match('^([^/]+)/(.+)$')
+        if res and GetResourceState(res) ~= 'missing' then
+            local tries = 0
+            while GetResourceState(res) ~= 'started' and tries < 120 do
+                Wait(500)
+                tries = tries + 1
+            end
+            local current = LoadResourceFile(res, file)
+            if not current or #current:gsub('%s', '') <= 2 then
+                if SaveResourceFile(res, file, content, -1) then
+                    print(('^3[aip_deploy] Données envoyées : %s^0'):format(path))
+                    ExecuteCommand('ensure ' .. res)
+                end
+            else
+                print(('^2[aip_deploy] Données déjà présentes, conservées : %s^0'):format(path))
+            end
+        end
+    end
+end)
