@@ -6,6 +6,8 @@
 -- ============================================================================================
 local queue = GetResourcePath(GetCurrentResourceName()) .. '/queue.txt'
 
+print('^2[aip_deploy] Prêt : les ressources envoyées sur GitHub seront redémarrées automatiquement.^0')
+
 CreateThread(function()
     while true do
         Wait(3000)
