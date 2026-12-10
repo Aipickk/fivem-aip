@@ -1,2 +1,5 @@
 # Données créées en jeu : jamais écrasées sur le serveur
 */data/*.json
+
+# File d attente du déploiement (VPS)
+aip_deploy/queue.txt
