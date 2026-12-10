@@ -1,0 +1,19 @@
+{
+    "title": "Repair",
+    "in_vehicle": "Get out of the vehicle to repair it.",
+    "no_vehicle": "No vehicle nearby.",
+    "no_need_basic": "This vehicle's engine already runs fine. The basic kit wouldn't do anything more.",
+    "no_need_advanced": "This vehicle is already in perfect condition.",
+    "no_control": "Unable to repair this vehicle right now, try again.",
+    "cancelled": "Repair cancelled.",
+    "too_far": "You moved too far from the vehicle.",
+    "progress_basic": "Repairing the engine...",
+    "progress_advanced": "Fully repairing the vehicle...",
+    "done_basic": "The engine runs again! (condition: %s %%)",
+    "done_advanced": "The vehicle is as good as new!",
+    "kit_worn_out": "Your %s is worn out, you threw it away.",
+    "shop_name": "Mechanic supplies",
+    "shop_target": "Mechanic supplies",
+    "no_kit_basic": "You don't have a repair kit on you.",
+    "no_kit_advanced": "You don't have an advanced repair kit on you."
+}

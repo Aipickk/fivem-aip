@@ -1,0 +1,19 @@
+{
+    "title": "Réparation",
+    "in_vehicle": "Sortez du véhicule pour le réparer.",
+    "no_vehicle": "Aucun véhicule à proximité.",
+    "no_need_basic": "Le moteur de ce véhicule tourne déjà bien. Le kit simple ne ferait rien de plus.",
+    "no_need_advanced": "Ce véhicule est déjà en parfait état.",
+    "no_control": "Impossible de réparer ce véhicule pour le moment, réessayez.",
+    "cancelled": "Réparation annulée.",
+    "too_far": "Vous vous êtes trop éloigné du véhicule.",
+    "progress_basic": "Réparation du moteur...",
+    "progress_advanced": "Réparation complète du véhicule...",
+    "done_basic": "Le moteur tourne à nouveau ! (état : %s %%)",
+    "done_advanced": "Le véhicule est comme neuf !",
+    "kit_worn_out": "Votre %s est usé, vous l'avez jeté.",
+    "shop_name": "Fournitures de mécanique",
+    "shop_target": "Fournitures de mécanique",
+    "no_kit_basic": "Vous n'avez pas de kit de réparation sur vous.",
+    "no_kit_advanced": "Vous n'avez pas de kit de réparation avancé sur vous."
+}
